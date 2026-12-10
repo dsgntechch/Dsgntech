@@ -1,0 +1,64 @@
+{
+  "projetos": [
+    {
+      "titulo": "Roll-up Tayob Hassam",
+      "cliente": "Tayob Hassam",
+      "ano": "",
+      "categoria": "Design Gráfico",
+      "ambito": "Design de impressão",
+      "resumo": "Roll-up para corretora de seguros.",
+      "descricao": "Design de roll-up para a corretora de seguros Tayob Hassam, pensado para eventos e pontos de atendimento: mensagem clara, hierarquia forte e leitura à distância.",
+      "capa": "/rollup.jpg",
+      "galeria": [],
+      "video": "",
+      "titulo_en": "Tayob Hassam Roll-up",
+      "resumo_en": "Roll-up banner for an insurance broker.",
+      "descricao_en": "Roll-up banner design for insurance broker Tayob Hassam, made for events and service points: clear message, strong hierarchy and easy to read from a distance."
+    },
+    {
+      "titulo": "Identidade Visual",
+      "cliente": "",
+      "ano": "",
+      "categoria": "Identidade Visual",
+      "ambito": "Branding",
+      "resumo": "Logotipo e variações de marca.",
+      "descricao": "Criação de logotipo e variações de marca para aplicação consistente em todos os pontos de contacto.",
+      "capa": "/identidade.webp",
+      "galeria": [],
+      "video": "",
+      "titulo_en": "Visual Identity",
+      "resumo_en": "Logo and brand variations.",
+      "descricao_en": "Logo and brand variations designed for consistent use across every touchpoint."
+    },
+    {
+      "titulo": "O Valor do Impacto Visual",
+      "cliente": "DSGNTECH",
+      "ano": "",
+      "categoria": "Redes Sociais",
+      "ambito": "Conteúdo para redes sociais",
+      "resumo": "Série de conteúdos que explica, vende e prende a atenção.",
+      "descricao": "Série de publicações para redes sociais que mostra o valor do design na comunicação das marcas: conteúdo que explica, vende e prende a atenção.",
+      "capa": "/impacto-01.jpg",
+      "galeria": ["/impacto-01.jpg", "/impacto-02.jpg", "/impacto-03.jpg", "/impacto-04.jpg", "/impacto-05.jpg", "/impacto-06.jpg", "/impacto-07.jpg"],
+      "video": "",
+      "titulo_en": "The Value of Visual Impact",
+      "resumo_en": "A content series that explains, sells and grabs attention.",
+      "descricao_en": "A social media series showing the value of design in brand communication: content that explains, sells and grabs attention."
+    },
+    {
+      "titulo": "Campanha Vicombil",
+      "cliente": "Vicombil",
+      "ano": "",
+      "categoria": "Redes Sociais",
+      "ambito": "Campanha social",
+      "resumo": "Campanha para redes sociais — \"Um mundo de energia para toda a família\".",
+      "descricao": "Campanha para redes sociais da Vicombil com o conceito \"Um mundo de energia para toda a família\".",
+      "capa": "/campanha.jpg",
+      "galeria": ["/campanha.jpg"],
+      "video": "",
+      "titulo_en": "Vicombil Campaign",
+      "resumo_en": "Social media campaign — \"A world of energy for the whole family\".",
+      "descricao_en": "Social media campaign for Vicombil built around the idea \"A world of energy for the whole family\"."
+    }
+  ]
+}

@@ -169,6 +169,48 @@ section{position:relative}
 .arc-card{position:absolute;left:0;top:0;width:clamp(150px,16vw,220px);aspect-ratio:9/16;margin-left:calc(clamp(150px,16vw,220px)/-2);border-radius:22px;overflow:hidden;backface-visibility:hidden;box-shadow:0 20px 50px -20px rgba(42,14,110,.5);will-change:transform}
 .arc-card img{width:100%;height:100%;object-fit:cover;pointer-events:none;user-select:none;-webkit-user-drag:none}
 
+/* portfolio */
+.pf-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(26px,3vw,40px)}
+.pf-head .head{margin-bottom:0}
+.pf-count{font-size:14px;color:var(--mute);padding-bottom:8px}
+.pf-filters{position:relative;display:flex;gap:4px;padding:5px;border-radius:99px;background:var(--soft);border:1px solid var(--line);width:max-content;max-width:100%;overflow-x:auto;scrollbar-width:none;margin-bottom:clamp(22px,2.6vw,34px)}
+.pf-filters::-webkit-scrollbar{display:none}
+.pf-filters button{position:relative;z-index:1;flex:none;padding:10px 18px;border-radius:99px;font-size:13px;font-weight:500;color:var(--ink-2);white-space:nowrap;transition:color .4s}
+.pf-filters button:hover{color:var(--ink)}
+.pf-filters button.on{color:#fff}
+.pf-filters sup{font-size:10px;font-weight:600;margin-left:5px;opacity:.55;vertical-align:4px}
+.pf-filters .pill{position:absolute;top:0;left:0;width:0;border-radius:99px;background:var(--ink);transition:transform .6s var(--ease),width .6s var(--ease)}
+.pf-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.pcard{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);padding:14px;background:#fff;opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease),box-shadow .6s var(--ease),border-color .5s}
+.pcard.in{opacity:1;transform:none}
+.pcard.in:hover{transform:translateY(-6px);box-shadow:0 34px 60px -32px rgba(42,14,110,.4);border-color:transparent}
+.pc-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 8px 14px}
+.pc-top b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;line-height:1.3}
+.pc-top small{display:block;font-size:12px;color:var(--mute);margin-top:2px}
+.pc-tag{flex:none;font-size:11px;font-weight:500;padding:6px 12px;border-radius:99px;border:1px solid var(--line);color:var(--ink-2);white-space:nowrap;transition:background .5s,color .5s,border-color .5s}
+.pcard:hover .pc-tag{background:var(--grad);color:#fff;border-color:transparent}
+.pc-media{position:relative;aspect-ratio:16/10;border-radius:18px;overflow:hidden;background:var(--soft);isolation:isolate}
+.pc-media img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.pcard:hover .pc-media img{transform:scale(1.07)}
+.pc-badge{position:absolute;top:12px;left:12px;display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:7px 12px;border-radius:99px;background:rgba(11,10,18,.6);color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.pc-badge svg{width:13px;height:13px}
+.pc-badge.v{left:auto;right:12px;background:var(--grad)}
+.pc-ph{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(60% 80% at 20% 75%,#5463F5,transparent),radial-gradient(55% 70% at 85% 30%,#9A27DC,transparent),#2a0e6e;color:#fff;font-weight:800;font-size:22px;letter-spacing:-.02em}
+.pc-ph em{font-style:normal;opacity:.6}
+.pcard h3{font-size:clamp(18px,1.6vw,22px);font-weight:600;letter-spacing:-.02em;line-height:1.25;margin:18px 8px 6px}
+.pcard p{font-size:14px;color:var(--ink-2);font-weight:300;margin:0 8px 18px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:auto 8px 2px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.pc-arrow{flex:none;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;color:var(--ink);transition:background .5s,border-color .5s,color .5s,transform .6s var(--ease)}
+.pc-arrow svg{width:16px;height:16px}
+.pcard:hover .pc-arrow{background:var(--grad);border-color:transparent;color:#fff;transform:rotate(-45deg)}
+.pf-empty{grid-column:1/-1;border:1.5px dashed #d9d4ee;border-radius:var(--r);padding:clamp(36px,6vw,70px) 24px;text-align:center;background:linear-gradient(180deg,#fbfaff,#fff)}
+.pf-empty .ic{width:56px;height:56px;margin:0 auto 18px;border-radius:18px;background:var(--grad);display:grid;place-items:center;color:#fff}
+.pf-empty .ic svg{width:24px;height:24px}
+.pf-empty h3{font-size:clamp(20px,2vw,26px);font-weight:600;letter-spacing:-.02em;margin-bottom:8px}
+.pf-empty p{color:var(--ink-2);font-weight:300;font-size:15px;max-width:420px;margin:0 auto 24px}
+.pf-more{display:flex;justify-content:center;margin-top:32px}
+.pf-more .btn[hidden]{display:none}
+
 /* why */
 .why{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
 .acc-item{position:relative;padding:22px 0 22px 28px;cursor:pointer}
@@ -275,7 +317,9 @@ footer{background:#050409;color:#fff;padding:clamp(64px,7vw,100px) 0 0;overflow:
   .foot>div:first-child{grid-column:span 2}
 }
 @media (max-width:640px){
-  .about,.svc,.bento,.price-list{grid-template-columns:1fr}
+  .about,.svc,.bento,.price-list,.pf-grid{grid-template-columns:1fr}
+  .pf-filters{margin-left:calc(var(--pad)*-1);margin-right:calc(var(--pad)*-1);max-width:none;width:auto;border-radius:0;border-left:0;border-right:0;padding:5px var(--pad)}
+  .pf-count{display:none}
   .bento{grid-auto-rows:340px}
   .card.span2{grid-column:auto}
   .plan ul{grid-template-columns:1fr}
@@ -436,43 +480,16 @@ footer{background:#050409;color:#fff;padding:clamp(64px,7vw,100px) 0 0;overflow:
 <!-- PORTFOLIO -->
 <section class="sec" id="portfolio" style="padding-top:0">
   <div class="wrap">
-    <div class="head">
-      <span class="kicker" data-reveal data-i18n="pf.k">Portfólio</span>
-      <h2 class="h2 split" data-i18n="pf.t">Projetos que <span class="serif grad-text">falam por nós.</span></h2>
+    <div class="pf-head">
+      <div class="head">
+        <span class="kicker" data-reveal data-i18n="pf.k">Portfólio</span>
+        <h2 class="h2 split" data-i18n="pf.t">Projetos que <span class="serif grad-text">deixam marca.</span></h2>
+      </div>
+      <span class="pf-count" id="pfCount" data-reveal></span>
     </div>
-    <div class="bento">
-      <div class="card span2 tilt" data-reveal>
-        <div class="media"><img src="campanha.jpg" alt="Campanha Vicombil" loading="lazy" style="object-position:center 30%"></div>
-        <div class="shade"></div>
-        <span class="tag" data-i18n="pf.1k">Campanha Social</span>
-        <div class="body"><h3>Vicombil</h3><p data-i18n="pf.1p">Campanha para redes sociais — "Um mundo de energia para toda a família".</p></div>
-      </div>
-      <div class="card white tilt" data-reveal>
-        <div class="media"><img src="identidade.webp" alt="Identidade visual" loading="lazy"></div>
-        <span class="tag dk">Branding</span>
-        <div class="body dark"><h3 data-i18n="pf.2t">Identidade Visual</h3><p data-i18n="pf.2p">Logotipo e variações de marca.</p></div>
-      </div>
-      <div class="card tilt" data-reveal style="background:#e9e9ee">
-        <div class="media"><img src="rollup.jpg" alt="Roll-up Tayob Hassam" loading="lazy"></div>
-        <div class="shade"></div>
-        <span class="tag" data-i18n="pf.3k">Design Gráfico</span>
-        <div class="body"><h3>Tayob Hassam</h3><p data-i18n="pf.3p">Roll-up para corretora de seguros.</p></div>
-      </div>
-      <div class="card span2 tilt" data-reveal>
-        <div class="fluid" data-fluid="bento" style="position:absolute;inset:0;z-index:-2"></div>
-        <div class="media" style="left:auto;width:min(40%,300px);right:6%;top:10%;bottom:-30%"><img src="impacto-01.jpg" alt="O Valor do Impacto Visual" loading="lazy" style="border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.35);transform:rotate(6deg)"></div>
-        <span class="tag" data-i18n="pf.4k">Conteúdo</span>
-        <div class="body" style="max-width:56%"><h3 data-i18n="pf.4t">O Valor do Impacto Visual</h3><p data-i18n="pf.4p">Série de conteúdos que explica, vende e prende a atenção.</p></div>
-      </div>
-    </div>
-    <div class="arc-title" data-reveal>
-      <h3 data-i18n="pf.arc">Conteúdo para redes sociais</h3>
-      <p data-i18n="pf.drag">Arraste para explorar →</p>
-    </div>
-  </div>
-  <div class="arc" id="arc">
-    <div class="arc-glow"></div>
-    <div class="arc-stage" id="arcStage"><div class="arc-card"><img src="impacto-01.jpg" alt="" draggable="false"></div><div class="arc-card"><img src="impacto-02.jpg" alt="" draggable="false"></div><div class="arc-card"><img src="impacto-03.jpg" alt="" draggable="false"></div><div class="arc-card"><img src="impacto-04.jpg" alt="" draggable="false"></div><div class="arc-card"><img src="impacto-05.jpg" alt="" draggable="false"></div><div class="arc-card"><img src="impacto-06.jpg" alt="" draggable="false"></div><div class="arc-card"><img src="impacto-07.jpg" alt="" draggable="false"></div><div class="arc-card"><img src="impacto-01.jpg" alt="" draggable="false"></div><div class="arc-card"><img src="impacto-03.jpg" alt="" draggable="false"></div><div class="arc-card"><img src="impacto-04.jpg" alt="" draggable="false"></div><div class="arc-card"><img src="impacto-06.jpg" alt="" draggable="false"></div><div class="arc-card"><img src="impacto-07.jpg" alt="" draggable="false"></div></div>
+    <div class="pf-filters" id="pfFilters" role="tablist" data-reveal><i class="pill"></i></div>
+    <div class="pf-grid" id="pfGrid" aria-live="polite"></div>
+    <div class="pf-more"><button type="button" class="btn magnetic" id="pfMore" hidden><span data-i18n="pf.more">Ver mais projetos</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button></div>
   </div>
 </section>
 
@@ -583,6 +600,7 @@ footer{background:#050409;color:#fff;padding:clamp(64px,7vw,100px) 0 0;overflow:
 <a class="wa" data-wa="general" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.1 0 12 0 5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.4z"/></svg></a>
 
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="portfolio.js"></script>
 <script>
 {
 const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
@@ -612,12 +630,9 @@ pt:{
  'svc.4t':'Vídeo &amp; Motion','svc.4p':'Vídeos para redes sociais, motion graphics e livestreams.',
  'svc.5t':'Suporte Técnico IT','svc.5p':'Manutenção, redes, antivírus e assistência para a sua empresa.',
  'svc.6t':'Sistemas de Faturação','svc.6p':'Implementação de sistemas de faturação e gestão integrados.',
- 'pf.k':'Portfólio','pf.t':'Projetos que <span class="serif grad-text">falam por nós.</span>',
- 'pf.1k':'Campanha Social','pf.1p':'Campanha para redes sociais — "Um mundo de energia para toda a família".',
- 'pf.2t':'Identidade Visual','pf.2p':'Logotipo e variações de marca.',
- 'pf.3k':'Design Gráfico','pf.3p':'Roll-up para corretora de seguros.',
- 'pf.4k':'Conteúdo','pf.4t':'O Valor do Impacto Visual','pf.4p':'Série de conteúdos que explica, vende e prende a atenção.',
- 'pf.arc':'Conteúdo para redes sociais','pf.drag':'Arraste para explorar →',
+ 'pf.k':'Portfólio','pf.t':'Projetos que <span class="serif grad-text">deixam marca.</span>',
+ 'pf.all':'Todos','pf.more':'Ver mais projetos','pf.view':'Ver projeto','pf.photo':'foto','pf.photos':'fotos','pf.video':'Vídeo',
+ 'pf.n1':'projeto','pf.nn':'projetos','pf.soon':'Em breve','pf.soonp':'Estamos a preparar novos trabalhos nesta categoria. Quer ser o próximo?','pf.cta':'Pedir um projeto','pf.err':'Não foi possível carregar os projetos.',
  'why.k':'Porquê a DSGNTECH','why.t':'Padrão global. <span class="serif grad-text">Execução local.</span>',
  'why.1t':'Velocidade','why.1p':'Processos acelerados por IA para entregas em tempo recorde.',
  'why.2t':'Precisão','why.2p':'Menos erro humano, mais eficiência técnica em cada projeto.',
@@ -659,12 +674,9 @@ en:{
  'svc.4t':'Video &amp; Motion','svc.4p':'Social media videos, motion graphics and livestreams.',
  'svc.5t':'IT Technical Support','svc.5p':'Maintenance, networks, antivirus and support for your business.',
  'svc.6t':'Invoicing Systems','svc.6p':'Setup of integrated invoicing and management systems.',
- 'pf.k':'Portfolio','pf.t':'Work that <span class="serif grad-text">speaks for us.</span>',
- 'pf.1k':'Social Campaign','pf.1p':'Social media campaign — "A world of energy for the whole family".',
- 'pf.2t':'Visual Identity','pf.2p':'Logo and brand variations.',
- 'pf.3k':'Graphic Design','pf.3p':'Roll-up banner for an insurance broker.',
- 'pf.4k':'Content','pf.4t':'The Value of Visual Impact','pf.4p':'A content series that explains, sells and grabs attention.',
- 'pf.arc':'Social media content','pf.drag':'Drag to explore →',
+ 'pf.k':'Portfolio','pf.t':'Work that <span class="serif grad-text">leaves a mark.</span>',
+ 'pf.all':'All','pf.more':'See more projects','pf.view':'View project','pf.photo':'photo','pf.photos':'photos','pf.video':'Video',
+ 'pf.n1':'project','pf.nn':'projects','pf.soon':'Coming soon','pf.soonp':'We are preparing new work in this category. Want to be next?','pf.cta':'Request a project','pf.err':'Could not load the projects.',
  'why.k':'Why DSGNTECH','why.t':'Global standard. <span class="serif grad-text">Local execution.</span>',
  'why.1t':'Speed','why.1p':'AI-accelerated processes for record delivery times.',
  'why.2t':'Precision','why.2p':'Less human error, more technical efficiency in every project.',
@@ -734,6 +746,7 @@ const applyLang=(l,first)=>{
   setStat(curI);
   $('#lang').classList.toggle('en',l==='en');
   $$('#lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+  window.pfRender&&pfRender(false);
   try{localStorage.setItem('dsgn-lang',l)}catch(e){}
   if(!first)requestAnimationFrame(()=>{$$('.split').forEach(h=>h.classList.add('in'));movePill($('#tabs button.on'))});
 };
@@ -840,23 +853,49 @@ items.forEach((it,i)=>it.addEventListener('click',()=>setAcc(i)));
 const accLoop=n=>{if(accVis&&!reduce){const p=Math.min(1,(n-start)/dur);items[curI].querySelector('.bar').style.height=(p*100)+'%';if(p>=1)setAcc((curI+1)%items.length)}requestAnimationFrame(accLoop)};
 requestAnimationFrame(accLoop);
 
-/* ---------- arc carousel ---------- */
-const stage=$('#arcStage'),arc=$('#arc'),cards=$$('.arc-card',stage);
-let off=0,vel=0,drag=false,lastX=0,arcVis=false,lastScroll=scrollY;
-const arcO=new IntersectionObserver(([e])=>arcVis=e.isIntersecting);arcO.observe(arc);
-arc.addEventListener('pointerdown',e=>{drag=true;lastX=e.clientX;arc.setPointerCapture(e.pointerId)});
-arc.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-lastX;lastX=e.clientX;vel=dx*.0025;off+=vel});
-const end=()=>drag=false;arc.addEventListener('pointerup',end);arc.addEventListener('pointercancel',end);
-const arcLoop=()=>{
-  if(arcVis){const ds=scrollY-lastScroll;
-    if(!drag){vel*=.94;off+=vel+(reduce?0:.0016)+ds*.0004}
-    const W=arc.clientWidth,cw=cards[0].offsetWidth,R=Math.max(700,W*.75),step=(cw+26)/R,N=cards.length,total=step*N;
-    cards.forEach((c,i)=>{let a=((i*step+off)%total+total)%total;if(a>total/2)a-=total;
-      c.style.opacity=Math.abs(a)<1.25?Math.min(1,(1.25-Math.abs(a))*3):0;
-      c.style.transform=`translate3d(${Math.sin(a)*R}px,${Math.abs(a)*-40}px,${(Math.cos(a)-1)*-R*.55-R*.25}px) rotateY(${-a*51.6}deg)`});
-  }
-  lastScroll=scrollY;requestAnimationFrame(arcLoop)};
-arcLoop();
+/* ---------- portfolio ---------- */
+const pfGrid=$('#pfGrid'),pfF=$('#pfFilters'),pfMore=$('#pfMore'),pfPill=$('#pfFilters .pill');
+let PJ=[],pfCat='*',pfShow=6,pfSeen=false,pfLoaded=false;
+const L=k=>T[lang][k];
+const ICON={cam:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>',
+  play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
+  arr:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+  star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg>'};
+const pfMovePill=()=>{const b=$('#pfFilters button.on');if(!b)return;pfPill.style.width=b.offsetWidth+'px';pfPill.style.height=b.offsetHeight+'px';pfPill.style.transform=`translate(${b.offsetLeft}px,${b.offsetTop}px)`};
+addEventListener('resize',pfMovePill);
+[['*'],...PF.CATS.map(c=>[c.pt])].forEach(([v])=>{const b=document.createElement('button');b.type='button';b.dataset.c=v;
+  b.addEventListener('click',()=>{if(pfCat===v)return;pfCat=v;pfShow=6;pfRender(true);
+    const r=b.getBoundingClientRect(),fr=pfF.getBoundingClientRect();if(r.left<fr.left||r.right>fr.right)pfF.scrollBy({left:r.left-fr.left-(fr.width-r.width)/2,behavior:'smooth'})});
+  pfF.appendChild(b)});
+const pfCard=p=>{const E=PF.esc,c=PF.cat(p.categoria,lang),img=PF.src(p.capa),title=PF.t(p,'titulo',lang),n=p.fotos.length;
+  const badge=PF.yt(p.video)?`<span class="pc-badge v">${ICON.play} ${L('pf.video')}</span>`:(n?`<span class="pc-badge">${ICON.cam} ${n} ${L(n>1?'pf.photos':'pf.photo')}</span>`:'');
+  const sub=[p.ano,p.cliente?c:''].filter(Boolean).map(E).join(' · ');
+  return `<a class="pcard" href="projeto.html?p=${encodeURIComponent(p.id)}">
+    <div class="pc-top"><div><b>${E(p.cliente||c)}</b>${sub?`<small>${sub}</small>`:''}</div><span class="pc-tag">+ ${E(c)}</span></div>
+    <div class="pc-media">${img?`<img src="${E(img)}" alt="${E(title)}" loading="lazy">`:'<div class="pc-ph"><span>DSGN<em>TECH.</em></span></div>'}${badge}</div>
+    <h3>${E(title)}</h3>${PF.t(p,'resumo',lang)?`<p>${E(PF.t(p,'resumo',lang))}</p>`:''}
+    <div class="pc-foot"><span>${L('pf.view')}</span><i class="pc-arrow">${ICON.arr}</i></div></a>`};
+const pfReveal=anim=>$$('.pcard:not(.in)',pfGrid).forEach((c,i)=>anim&&!reduce?setTimeout(()=>c.classList.add('in'),60+i*80):c.classList.add('in'));
+window.pfRender=anim=>{
+  $$('#pfFilters button').forEach(b=>{const v=b.dataset.c,n=PJ.filter(p=>v==='*'||p.categoria===v).length;
+    b.classList.toggle('on',v===pfCat);b.setAttribute('aria-selected',v===pfCat);b.innerHTML=PF.esc(v==='*'?L('pf.all'):PF.cat(v,lang))+(pfLoaded?`<sup>${n}</sup>`:'')});
+  requestAnimationFrame(pfMovePill);
+  if(!pfLoaded)return;
+  $('#pfCount').textContent=PJ.length+' '+L(PJ.length===1?'pf.n1':'pf.nn');
+  const list=PJ.filter(p=>pfCat==='*'||p.categoria===pfCat);
+  if(!list.length){
+    const cname=PF.cat(pfCat,lang),msg=lang==='en'?`Hi DSGNTECH! I'd like a ${cname} project.`:`Olá DSGNTECH! Gostaria de um projeto de ${cname}.`;
+    pfGrid.innerHTML=`<div class="pf-empty"><div class="ic">${ICON.star}</div><h3>${L('pf.soon')}: ${PF.esc(cname)}</h3><p>${L('pf.soonp')}</p><a class="btn solid" target="_blank" rel="noopener" href="${WA+encodeURIComponent(msg)}"><span>${L('pf.cta')}</span> ${ICON.arr}</a></div>`;
+    pfMore.hidden=true;return}
+  pfGrid.innerHTML=list.slice(0,pfShow).map(pfCard).join('');
+  pfMore.hidden=list.length<=pfShow;
+  if(pfSeen)pfReveal(anim);
+};
+pfMore.addEventListener('click',()=>{pfShow+=6;const before=$$('.pcard',pfGrid).length;pfRender(false);$$('.pcard',pfGrid).forEach((c,i)=>{if(i<before)c.classList.add('in')});pfReveal(true)});
+new IntersectionObserver(([e],o)=>{if(e.isIntersecting){pfSeen=true;pfReveal(true);o.disconnect()}},{rootMargin:'0px 0px -10% 0px'}).observe(pfGrid);
+pfRender(false);
+[pfGrid,pfF].forEach(el=>{el.addEventListener('pointerover',e=>{if(e.target.closest('a,button'))cur.classList.add('big')});el.addEventListener('pointerout',e=>{if(!(e.relatedTarget&&e.relatedTarget.closest&&e.relatedTarget.closest('a,button')))cur.classList.remove('big')})});
+PF.load().then(list=>{PJ=list;pfLoaded=true;pfRender(true)}).catch(()=>{pfGrid.innerHTML=`<div class="pf-empty"><p>${L('pf.err')}</p></div>`});
 }
 </script>
 </body>
