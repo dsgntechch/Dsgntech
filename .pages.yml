@@ -1,0 +1,72 @@
+# Painel de gestão do portfólio DSGNTECH (Pages CMS — https://app.pagescms.org)
+# As fotos carregadas ficam na pasta /portfolio do repositório.
+media:
+  input: portfolio
+  output: /portfolio
+  categories: [image]
+
+content:
+  - name: portfolio
+    label: Portfólio
+    type: file
+    path: projetos.json
+    format: json
+    fields:
+      - name: projetos
+        label: Projetos (o último da lista aparece primeiro no site)
+        type: object
+        list: true
+        fields:
+          - name: titulo
+            label: Título
+            type: string
+            required: true
+          - name: cliente
+            label: Cliente
+            type: string
+          - name: ano
+            label: Ano
+            type: string
+            description: "Ex.: 2026"
+          - name: categoria
+            label: Categoria
+            type: select
+            required: true
+            options:
+              values:
+                - Identidade Visual
+                - Design Gráfico
+                - Redes Sociais
+                - Web Design
+                - Vídeo & Motion
+                - IT Support
+          - name: ambito
+            label: Âmbito
+            type: string
+            description: "Ex.: Branding, Campanha social, Website institucional"
+          - name: resumo
+            label: Resumo (aparece no cartão)
+            type: string
+          - name: descricao
+            label: Descrição completa (página do projeto)
+            type: text
+          - name: capa
+            label: Foto de capa
+            type: image
+          - name: galeria
+            label: Galeria de fotos
+            type: image
+            list: true
+          - name: video
+            label: Link do YouTube (opcional)
+            type: string
+            description: Se preencher, o vídeo aparece no lugar da capa.
+          - name: titulo_en
+            label: Título em inglês (opcional)
+            type: string
+          - name: resumo_en
+            label: Resumo em inglês (opcional)
+            type: string
+          - name: descricao_en
+            label: Descrição em inglês (opcional)
+            type: text
